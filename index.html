@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elbe94 Cleani Control Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <span class="logo">🧹 Elbe94 Cleani</span>
+    <ul>
+      <li><a href="#services">Ydelser</a></li>
+      <li><a href="#about">Om os</a></li>
+      <li><a href="#contact">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Elbe94 Cleani Control Hub</h1>
+    <p>Professionel rengøring – vi gør dit hjem eller kontor strålende rent.</p>
+    <a href="#contact" class="btn">Bestil en opgave</a>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <h2>Vores Ydelser</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="icon">🏠</div>
+        <h3>Hjemmerengøring</h3>
+        <p>Grundig rengøring af dit hjem fra kælder til kvist – tilpasset dine behov.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🏢</div>
+        <h3>Erhvervsrengøring</h3>
+        <p>Professionel rengøring af kontorer og erhvervslokaler i alle størrelser.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🪟</div>
+        <h3>Vinduespudsning</h3>
+        <p>Krystalklare vinduer indvendig og udvendig – hurtigt og effektivt.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">✅</div>
+        <h3>Fraflytningsrengøring</h3>
+        <p>Komplet rengøring ved fraflytning – klar til aflevering og ny lejer.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <h2>Om Os</h2>
+      <p>
+        Elbe94 Cleani Control Hub er din pålidelige partner inden for rengøring.
+        Vi tilbyder fleksible løsninger til private og erhverv, og vi bruger
+        miljøvenlige rengøringsmidler. Med erfarne medarbejdere og høje
+        kvalitetsstandarder sikrer vi, at du altid er tilfreds med resultatet.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Kontakt Os</h2>
+    <form>
+      <input type="text" name="name" placeholder="Dit navn" required />
+      <input type="email" name="email" placeholder="Din e-mail" required />
+      <input type="tel" name="phone" placeholder="Telefonnummer" />
+      <textarea name="message" placeholder="Beskriv din opgave..."></textarea>
+      <button type="submit">Send forespørgsel</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Elbe94 Cleani Control Hub. Alle rettigheder forbeholdes.</p>
+  </footer>
+
+  <script>
+    document.querySelector('.contact form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      this.innerHTML = '<p style="text-align:center;color:#1a73e8;font-size:1.1rem;">Tak for din forespørgsel! Vi vender tilbage hurtigst muligt.</p>';
+    });
+  </script>
+
+</body>
+</html>
